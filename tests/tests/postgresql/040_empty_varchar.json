@@ -1,0 +1,9 @@
+{
+    "test_desc" : "distinguish empty varchar from SQL NULL",
+    "server" : {
+        "version" : {
+            "min" : "9.2.0",
+            "max" : ""
+        }
+    }
+}
